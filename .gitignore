@@ -1,0 +1,12 @@
+.env
+.env.*
+*.pem
+*.key
+*.cmd
+*.cjs
+*.zip
+node_modules/
+work/
+outputs/
+.DS_Store
+Thumbs.db
