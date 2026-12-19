@@ -734,6 +734,7 @@ function landing(p,editing=false,publishId="",archive=false){
  `;
  const unitStyle=plans.length?unitStyleFor(p.layout===DEFAULT_LAYOUT,editing):"";
  const style=unitStyle+headerLogoCSS+(Object.keys(p.icons||{}).length?customIconCSS:"")+resizedCSS+(editing?`
+ .site-header{transition:none}
  .quick-btn button:disabled,.fixed-cta-btn[aria-disabled],.project-scroll-down[aria-disabled]{pointer-events:none;cursor:default;opacity:1}
  .quick-btn,.fixed-cta,.scroll-down,.project-scroll-down{cursor:default;user-select:none}
  .premium-card-icon[role=button]{cursor:pointer;position:relative;border-radius:6px}
